@@ -1,0 +1,40 @@
+<svg width="926" height="120" viewBox="0 0 926 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Achievement Board">
+  <rect x="0.5" y="0.5" width="925" height="119" rx="10" fill="#0d1117" stroke="#30363d"/>
+  
+  <g transform="translate(12, 14)">
+    <rect x="0" y="0" width="142" height="92" rx="8" fill="#161b22" stroke="#f107a0" stroke-opacity="0.55"/>
+    <text x="71" y="30" text-anchor="middle" font-size="20" font-family="Segoe UI Emoji, Apple Color Emoji, sans-serif" fill="#ffffff">⚡</text>
+    <text x="71" y="54" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">Quickdraw</text>
+    <text x="71" y="74" text-anchor="middle" fill="#f107a0" font-size="10" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">UNLOCKED</text>
+  </g>
+  <g transform="translate(164, 14)">
+    <rect x="0" y="0" width="142" height="92" rx="8" fill="#161b22" stroke="#f107a0" stroke-opacity="0.55"/>
+    <text x="71" y="30" text-anchor="middle" font-size="20" font-family="Segoe UI Emoji, Apple Color Emoji, sans-serif" fill="#ffffff">🤝</text>
+    <text x="71" y="54" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">Pair Extraordinaire</text>
+    <text x="71" y="74" text-anchor="middle" fill="#f107a0" font-size="10" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">UNLOCKED</text>
+  </g>
+  <g transform="translate(316, 14)">
+    <rect x="0" y="0" width="142" height="92" rx="8" fill="#161b22" stroke="#f107a0" stroke-opacity="0.55"/>
+    <text x="71" y="30" text-anchor="middle" font-size="20" font-family="Segoe UI Emoji, Apple Color Emoji, sans-serif" fill="#ffffff">🦈</text>
+    <text x="71" y="54" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">Pull Shark</text>
+    <text x="71" y="74" text-anchor="middle" fill="#f107a0" font-size="10" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">TIER X2</text>
+  </g>
+  <g transform="translate(468, 14)">
+    <rect x="0" y="0" width="142" height="92" rx="8" fill="#161b22" stroke="#f107a0" stroke-opacity="0.55"/>
+    <text x="71" y="30" text-anchor="middle" font-size="20" font-family="Segoe UI Emoji, Apple Color Emoji, sans-serif" fill="#ffffff">🚀</text>
+    <text x="71" y="54" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">YOLO</text>
+    <text x="71" y="74" text-anchor="middle" fill="#f107a0" font-size="10" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">UNLOCKED</text>
+  </g>
+  <g transform="translate(620, 14)">
+    <rect x="0" y="0" width="142" height="92" rx="8" fill="#161b22" stroke="#00d4ff" stroke-opacity="0.55"/>
+    <text x="71" y="30" text-anchor="middle" font-size="20" font-family="Segoe UI Emoji, Apple Color Emoji, sans-serif" fill="#ffffff">★</text>
+    <text x="71" y="54" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">Star Collector</text>
+    <text x="71" y="74" text-anchor="middle" fill="#00d4ff" font-size="10" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">121 STARS</text>
+  </g>
+  <g transform="translate(772, 14)">
+    <rect x="0" y="0" width="142" height="92" rx="8" fill="#161b22" stroke="#7b2ff7" stroke-opacity="0.55"/>
+    <text x="71" y="30" text-anchor="middle" font-size="20" font-family="Segoe UI Emoji, Apple Color Emoji, sans-serif" fill="#ffffff">🏆</text>
+    <text x="71" y="54" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">Active Builder</text>
+    <text x="71" y="74" text-anchor="middle" fill="#7b2ff7" font-size="10" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">71 REPOS · 2,000/YR</text>
+  </g>
+</svg>

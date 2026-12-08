@@ -1,0 +1,37 @@
+<svg width="450" height="195" viewBox="0 0 450 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Most Used Languages">
+  <defs>
+    <linearGradient id="langBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f107a0"/>
+      <stop offset="100%" stop-color="#00d4ff"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="24" y="52" width="402" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="449" height="194" rx="10" fill="#0d1117" stroke="url(#langBorder)" stroke-opacity="0.45"/>
+  <text x="24" y="34" fill="#f107a0" font-size="17" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">Most Used Languages</text>
+  <g clip-path="url(#barClip)">
+    <rect x="24.0" y="52" width="308.4" height="10" fill="#178600"/>
+    <rect x="332.4" y="52" width="27.4" height="10" fill="#3178c6"/>
+    <rect x="359.8" y="52" width="25.3" height="10" fill="#f34b7d"/>
+    <rect x="385.1" y="52" width="21.4" height="10" fill="#9400ff"/>
+    <rect x="406.5" y="52" width="11.0" height="10" fill="#f1e05a"/>
+    <rect x="417.5" y="52" width="5.7" height="10" fill="#3572A5"/>
+    <rect x="423.3" y="52" width="2.7" height="10" fill="#00B4AB"/>
+  </g>
+  
+  <circle cx="29" cy="88" r="5" fill="#178600"/>
+  <text x="40" y="92" fill="#c9d1d9" font-size="12" font-family="Segoe UI, Ubuntu, sans-serif">C# <tspan fill="#8b949e">76.7%</tspan></text>
+  <circle cx="235" cy="88" r="5" fill="#3178c6"/>
+  <text x="246" y="92" fill="#c9d1d9" font-size="12" font-family="Segoe UI, Ubuntu, sans-serif">TypeScript <tspan fill="#8b949e">6.8%</tspan></text>
+  <circle cx="29" cy="112" r="5" fill="#f34b7d"/>
+  <text x="40" y="116" fill="#c9d1d9" font-size="12" font-family="Segoe UI, Ubuntu, sans-serif">C++ <tspan fill="#8b949e">6.3%</tspan></text>
+  <circle cx="235" cy="112" r="5" fill="#9400ff"/>
+  <text x="246" y="116" fill="#c9d1d9" font-size="12" font-family="Segoe UI, Ubuntu, sans-serif">ASP.NET <tspan fill="#8b949e">5.3%</tspan></text>
+  <circle cx="29" cy="136" r="5" fill="#f1e05a"/>
+  <text x="40" y="140" fill="#c9d1d9" font-size="12" font-family="Segoe UI, Ubuntu, sans-serif">JavaScript <tspan fill="#8b949e">2.7%</tspan></text>
+  <circle cx="235" cy="136" r="5" fill="#3572A5"/>
+  <text x="246" y="140" fill="#c9d1d9" font-size="12" font-family="Segoe UI, Ubuntu, sans-serif">Python <tspan fill="#8b949e">1.4%</tspan></text>
+  <circle cx="29" cy="160" r="5" fill="#00B4AB"/>
+  <text x="40" y="164" fill="#c9d1d9" font-size="12" font-family="Segoe UI, Ubuntu, sans-serif">Dart <tspan fill="#8b949e">0.7%</tspan></text>
+</svg>

@@ -1,0 +1,34 @@
+<svg width="450" height="195" viewBox="0 0 450 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DharmikGohil013 GitHub Stats">
+  <defs>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f107a0"/>
+      <stop offset="50%" stop-color="#7b2ff7"/>
+      <stop offset="100%" stop-color="#00d4ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="449" height="194" rx="10" fill="#0d1117" stroke="url(#accentGrad)" stroke-opacity="0.45"/>
+  <text x="24" y="34" fill="#f107a0" font-size="17" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">DharmikGohil013's GitHub Stats</text>
+  
+  <text x="24" y="64" fill="#f107a0" font-size="13" font-family="Segoe UI, Ubuntu, sans-serif">★</text>
+  <text x="46" y="64" fill="#c9d1d9" font-size="13" font-weight="600" font-family="Segoe UI, Ubuntu, sans-serif">Total Stars Earned:</text>
+  <text x="265" y="64" fill="#ffffff" font-size="13" font-weight="700" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif">121</text>
+  <text x="24" y="90" fill="#00d4ff" font-size="13" font-family="Segoe UI, Ubuntu, sans-serif">⚡</text>
+  <text x="46" y="90" fill="#c9d1d9" font-size="13" font-weight="600" font-family="Segoe UI, Ubuntu, sans-serif">Contributions (1y):</text>
+  <text x="265" y="90" fill="#ffffff" font-size="13" font-weight="700" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif">2,000</text>
+  <text x="24" y="116" fill="#7b2ff7" font-size="13" font-family="Segoe UI, Ubuntu, sans-serif">⎇</text>
+  <text x="46" y="116" fill="#c9d1d9" font-size="13" font-weight="600" font-family="Segoe UI, Ubuntu, sans-serif">Public Merged PRs:</text>
+  <text x="265" y="116" fill="#ffffff" font-size="13" font-weight="700" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif">4</text>
+  <text x="24" y="142" fill="#f107a0" font-size="13" font-family="Segoe UI, Ubuntu, sans-serif">📦</text>
+  <text x="46" y="142" fill="#c9d1d9" font-size="13" font-weight="600" font-family="Segoe UI, Ubuntu, sans-serif">Public Repositories:</text>
+  <text x="265" y="142" fill="#ffffff" font-size="13" font-weight="700" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif">71</text>
+  <text x="24" y="168" fill="#00d4ff" font-size="13" font-family="Segoe UI, Ubuntu, sans-serif">👥</text>
+  <text x="46" y="168" fill="#c9d1d9" font-size="13" font-weight="600" font-family="Segoe UI, Ubuntu, sans-serif">Followers:</text>
+  <text x="265" y="168" fill="#ffffff" font-size="13" font-weight="700" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif">19</text>
+  <g transform="translate(362, 102)">
+    <circle cx="0" cy="0" r="36" stroke="#1f2937" stroke-width="6" fill="none"/>
+    <circle cx="0" cy="0" r="36" stroke="url(#accentGrad)" stroke-width="6" stroke-linecap="round"
+      stroke-dasharray="226.2" stroke-dashoffset="18.1" transform="rotate(-90)" fill="none"/>
+    <text x="0" y="7" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="800" font-family="Segoe UI, Ubuntu, sans-serif">S</text>
+    <text x="0" y="54" text-anchor="middle" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">RANK</text>
+  </g>
+</svg>

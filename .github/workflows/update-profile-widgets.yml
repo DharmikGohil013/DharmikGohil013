@@ -1,0 +1,52 @@
+name: Update Profile Widgets
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_widgets.mjs"
+      - ".github/workflows/update-profile-widgets.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-widgets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate static profile SVG widgets
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: node scripts/generate_widgets.mjs
+
+      - name: Generate contribution snake SVG
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            github-user-contribution.svg?palette=github-dark
+
+      - name: Commit updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/*.svg github-user-contribution.svg
+          if git diff --cached --quiet; then
+            echo "No widget changes to commit."
+          else
+            git commit -m "chore: refresh profile SVG widgets"
+            git push
+          fi
