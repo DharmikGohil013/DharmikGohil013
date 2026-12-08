@@ -56,7 +56,7 @@
 ---
 
 <!-- PLAYER CARD / WHOAMI -->
-<img align="right" width="42%" src="https://github-readme-stats.vercel.app/api?username=dharmikgohil013&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f107a0&icon_color=7b2ff7&text_color=c9d1d9&ring_color=f107a0&count_private=true" />
+<img align="right" width="42%" src="https://raw.githubusercontent.com/DharmikGohil013/DharmikGohil013/main/assets/stats-card.svg" alt="DharmikGohil013 GitHub Stats" />
 
 ### `🕹️ PLAYER CARD`
 
@@ -109,7 +109,7 @@
 
 ### `🏆 ACHIEVEMENT BOARD`
 
-<img src="https://github-profile-trophy.vercel.app/?username=dharmikgohil013&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" width="100%" />
+<img src="https://raw.githubusercontent.com/DharmikGohil013/DharmikGohil013/main/assets/trophies.svg" width="100%" alt="GitHub Achievement Board" />
 
 </div>
 
@@ -167,23 +167,12 @@
 <div align="center">
 
 <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=dharmikgohil013&theme=tokyonight&hide_border=true&background=0D1117&ring=f107a0&fire=7b2ff7&currStreakLabel=00d4ff&sideLabels=f107a0&dates=8b949e" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dharmikgohil013&hide_border=true&bg_color=0d1117&title_color=f107a0&text_color=c9d1d9&hide=html,css,cmake&layout=compact&langs_count=7" />
+<img width="49%" src="https://raw.githubusercontent.com/DharmikGohil013/DharmikGohil013/main/assets/top-langs.svg" alt="Most Used Languages" />
 
 <br/>
 
 <!-- 3D ISOMETRIC CONTRIBUTION GRAPH -->
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=dharmikgohil013&bg_color=0d1117&color=f107a0&line=7b2ff7&point=00d4ff&hide_border=true&area=true&area_color=7b2ff733&custom_title=⚡+COMMIT+HISTORY+⚡" />
-
-</div>
-
----
-
-<!-- ANIMATED METRICS — FULL STAT SCREEN -->
-<div align="center">
-
-### `🧬 PROFILE METRICS`
-
-<img src="https://metrics.lecoq.io/dharmikgohil013?template=classic&base=header%2C+activity%2C+community%2C+repositories%2C+metadata&base.indepth=false&base.hireable=false&base.skip=false&config.timezone=Asia%2FKolkata&config.twemoji=true&config.gemoji=true&config.octicon=true&config.display=large&config.animations=true&config.padding=0" width="70%" />
+<img width="95%" src="https://raw.githubusercontent.com/DharmikGohil013/DharmikGohil013/main/assets/activity-graph.svg" alt="Contribution Activity Graph" />
 
 </div>
 
@@ -256,15 +245,6 @@
 ║  📌 SAVE POINT REACHED — dharmikgohil.art                       ║
 ╚══════════════════════════════════════════════════════════════════╝
 ```
-
-</div>
-
----
-
-<!-- ANIMATED PACMAN / GAME FOOTER GIF -->
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/trinib/trinib/a5f17399d881c5651a89bfe4a621893f5e6b2346/images/marquee.svg" width="100%"/>
 
 </div>
 
