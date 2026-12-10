@@ -338,6 +338,102 @@ function renderActivityGraphSvg(days) {
 `;
 }
 
+function aggregateMonthlyContributions(days) {
+  const map = new Map();
+  for (const d of days) {
+    const month = d.date.slice(0, 7);
+    map.set(month, (map.get(month) || 0) + d.count);
+  }
+  return [...map.entries()]
+    .sort((a, b) => a[0].localeCompare(b[0]))
+    .slice(-12)
+    .map(([label, value]) => ({ label, value }));
+}
+
+function renderHistoryPanelSvg(title, points, themeName) {
+  const THEMES = {
+    light: {
+      bg: '#ffffff',
+      border: '#e5e7eb',
+      text: '#111827',
+      muted: '#6b7280',
+      line: '#4f46e5',
+      grid: '#e5e7eb',
+    },
+    dark: {
+      bg: '#161b22',
+      border: '#30363d',
+      text: '#e6edf3',
+      muted: '#8b949e',
+      line: '#818cf8',
+      grid: '#30363d',
+    },
+  };
+  const theme = THEMES[themeName];
+  const W = 1100;
+  const H = 340;
+  const pad = { top: 52, right: 28, bottom: 64, left: 56 };
+  const plotW = W - pad.left - pad.right;
+  const plotH = H - pad.top - pad.bottom;
+
+  const rawMax = Math.max(4, ...points.map((p) => p.value));
+  const step = rawMax <= 10 ? 2 : rawMax <= 25 ? 5 : rawMax <= 100 ? 20 : Math.ceil(rawMax / 5 / 10) * 10;
+  const maxVal = Math.ceil(rawMax / step) * step;
+  const lastIndex = Math.max(points.length - 1, 1);
+
+  const xAt = (idx) => pad.left + (idx / lastIndex) * plotW;
+  const yAt = (val) => pad.top + plotH - (val / maxVal) * plotH;
+
+  const linePath = points
+    .map((p, idx) => `${idx === 0 ? 'M' : 'L'}${xAt(idx).toFixed(1)},${yAt(p.value).toFixed(1)}`)
+    .join(' ');
+
+  const ticks = [0, 1, 2, 3, 4, 5].map((i) => Math.round((i * maxVal) / 5));
+  const gridLines = ticks
+    .slice(1)
+    .map(
+      (val) =>
+        `<line x1="${pad.left}" y1="${yAt(val).toFixed(1)}" x2="${W - pad.right}" y2="${yAt(val).toFixed(1)}" stroke="${theme.grid}" stroke-dasharray="5 5" stroke-width="1"/>`
+    )
+    .join('');
+
+  const yLabels = ticks
+    .map(
+      (val) =>
+        `<text x="${pad.left - 10}" y="${(yAt(val) + 4).toFixed(1)}" fill="${theme.muted}" font-size="12" text-anchor="end" font-family="system-ui,-apple-system,sans-serif">${val}</text>`
+    )
+    .join('');
+
+  const markers = points
+    .map(
+      (p, idx) =>
+        `<circle cx="${xAt(idx).toFixed(1)}" cy="${yAt(p.value).toFixed(1)}" r="4.2" fill="${theme.bg}" stroke="${theme.line}" stroke-width="2.8"/>`
+    )
+    .join('');
+
+  const labelCount = Math.min(8, points.length);
+  const labelIndexes = Array.from({ length: labelCount }, (_, i) =>
+    labelCount === 1 ? 0 : Math.round((i * lastIndex) / (labelCount - 1))
+  );
+  const xLabels = labelIndexes
+    .map((idx, pos) => {
+      const anchor = pos === 0 ? 'start' : pos === labelIndexes.length - 1 ? 'end' : 'middle';
+      return `<text x="${xAt(idx).toFixed(1)}" y="${H - 18}" fill="${theme.muted}" font-size="12" text-anchor="${anchor}" font-family="system-ui,-apple-system,sans-serif">${esc(points[idx].label)}</text>`;
+    })
+    .join('');
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(title)}">
+  <rect width="${W}" height="${H}" fill="${theme.bg}" stroke="${theme.border}" rx="10"/>
+  <text x="20" y="30" fill="${theme.text}" font-size="18" font-weight="700" font-family="system-ui,-apple-system,sans-serif">${esc(title)}</text>
+  ${gridLines}
+  ${yLabels}
+  <path d="${linePath}" fill="none" stroke="${theme.line}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  ${markers}
+  ${xLabels}
+</svg>
+`;
+}
+
 async function main() {
   await fs.mkdir(OUT_DIR, { recursive: true });
 
@@ -358,6 +454,9 @@ async function main() {
   const followers = Number(user.followers || 0);
   const rank = computeRank({ yearlyTotal, totalStars, mergedPrs, publicRepos });
 
+  const daily90 = days.slice(-90).map((d) => ({ label: d.date, value: d.count }));
+  const monthly12 = aggregateMonthlyContributions(days);
+
   await Promise.all([
     fs.writeFile(
       path.join(OUT_DIR, 'stats-card.svg'),
@@ -371,10 +470,30 @@ async function main() {
       'utf8'
     ),
     fs.writeFile(path.join(OUT_DIR, 'activity-graph.svg'), renderActivityGraphSvg(days), 'utf8'),
+    fs.writeFile(
+      path.join(OUT_DIR, 'daily-history-dark.svg'),
+      renderHistoryPanelSvg('Daily Contributions (Last 90 Days)', daily90, 'dark'),
+      'utf8'
+    ),
+    fs.writeFile(
+      path.join(OUT_DIR, 'daily-history.svg'),
+      renderHistoryPanelSvg('Daily Contributions (Last 90 Days)', daily90, 'light'),
+      'utf8'
+    ),
+    fs.writeFile(
+      path.join(OUT_DIR, 'monthly-history-dark.svg'),
+      renderHistoryPanelSvg('Monthly Contributions (Last 12 Months)', monthly12, 'dark'),
+      'utf8'
+    ),
+    fs.writeFile(
+      path.join(OUT_DIR, 'monthly-history.svg'),
+      renderHistoryPanelSvg('Monthly Contributions (Last 12 Months)', monthly12, 'light'),
+      'utf8'
+    ),
   ]);
 
   console.log(
-    `Generated 4 SVGs in ${OUT_DIR}: stars=${totalStars}, contribs=${yearlyTotal}, repos=${publicRepos}, badges=${badges.length}, days=${days.length}`
+    `Generated 8 SVGs in ${OUT_DIR}: stars=${totalStars}, contribs=${yearlyTotal}, repos=${publicRepos}, badges=${badges.length}, days=${days.length}`
   );
 }
 

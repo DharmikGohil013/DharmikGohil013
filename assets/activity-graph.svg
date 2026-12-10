@@ -11,11 +11,11 @@
   <line x1="48" y1="204.0" x2="836" y2="204.0" stroke="#21262d" stroke-dasharray="3 3"/>
   <text x="40" y="208.0" text-anchor="end" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">0</text>
   <line x1="48" y1="127.0" x2="836" y2="127.0" stroke="#21262d" stroke-dasharray="3 3"/>
-  <text x="40" y="131.0" text-anchor="end" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">26</text>
+  <text x="40" y="131.0" text-anchor="end" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">60</text>
   <line x1="48" y1="50.0" x2="836" y2="50.0" stroke="#21262d" stroke-dasharray="3 3"/>
-  <text x="40" y="54.0" text-anchor="end" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">52</text>
-  <path d="M 48.0 204.0 L 75.2 204.0 L 102.3 204.0 L 129.5 204.0 L 156.7 204.0 L 183.9 204.0 L 211.0 204.0 L 238.2 204.0 L 265.4 204.0 L 292.6 201.0 L 319.7 204.0 L 346.9 201.0 L 374.1 198.1 L 401.2 201.0 L 428.4 204.0 L 455.6 195.1 L 482.8 192.2 L 509.9 201.0 L 537.1 186.2 L 564.3 201.0 L 591.4 50.0 L 618.6 204.0 L 645.8 171.4 L 673.0 189.2 L 700.1 201.0 L 727.3 204.0 L 754.5 204.0 L 781.7 204.0 L 808.8 130.0 L 836.0 73.7 L 836.0 204.0 L 48.0 204.0 Z" fill="url(#areaGrad)"/>
-  <path d="M 48.0 204.0 L 75.2 204.0 L 102.3 204.0 L 129.5 204.0 L 156.7 204.0 L 183.9 204.0 L 211.0 204.0 L 238.2 204.0 L 265.4 204.0 L 292.6 201.0 L 319.7 204.0 L 346.9 201.0 L 374.1 198.1 L 401.2 201.0 L 428.4 204.0 L 455.6 195.1 L 482.8 192.2 L 509.9 201.0 L 537.1 186.2 L 564.3 201.0 L 591.4 50.0 L 618.6 204.0 L 645.8 171.4 L 673.0 189.2 L 700.1 201.0 L 727.3 204.0 L 754.5 204.0 L 781.7 204.0 L 808.8 130.0 L 836.0 73.7" stroke="#7b2ff7" stroke-width="2.5" stroke-linejoin="round" fill="none"/>
+  <text x="40" y="54.0" text-anchor="end" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">119</text>
+  <path d="M 48.0 204.0 L 75.2 204.0 L 102.3 204.0 L 129.5 204.0 L 156.7 204.0 L 183.9 204.0 L 211.0 204.0 L 238.2 202.7 L 265.4 204.0 L 292.6 202.7 L 319.7 201.4 L 346.9 202.7 L 374.1 204.0 L 401.2 200.1 L 428.4 198.8 L 455.6 202.7 L 482.8 196.2 L 509.9 202.7 L 537.1 136.7 L 564.3 204.0 L 591.4 189.8 L 618.6 197.5 L 645.8 202.7 L 673.0 204.0 L 700.1 204.0 L 727.3 204.0 L 754.5 171.6 L 781.7 50.0 L 808.8 184.6 L 836.0 192.4 L 836.0 204.0 L 48.0 204.0 Z" fill="url(#areaGrad)"/>
+  <path d="M 48.0 204.0 L 75.2 204.0 L 102.3 204.0 L 129.5 204.0 L 156.7 204.0 L 183.9 204.0 L 211.0 204.0 L 238.2 202.7 L 265.4 204.0 L 292.6 202.7 L 319.7 201.4 L 346.9 202.7 L 374.1 204.0 L 401.2 200.1 L 428.4 198.8 L 455.6 202.7 L 482.8 196.2 L 509.9 202.7 L 537.1 136.7 L 564.3 204.0 L 591.4 189.8 L 618.6 197.5 L 645.8 202.7 L 673.0 204.0 L 700.1 204.0 L 727.3 204.0 L 754.5 171.6 L 781.7 50.0 L 808.8 184.6 L 836.0 192.4" stroke="#7b2ff7" stroke-width="2.5" stroke-linejoin="round" fill="none"/>
   <circle cx="48.0" cy="204.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
   <circle cx="75.2" cy="204.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
   <circle cx="102.3" cy="204.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
@@ -23,34 +23,34 @@
   <circle cx="156.7" cy="204.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
   <circle cx="183.9" cy="204.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
   <circle cx="211.0" cy="204.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="238.2" cy="204.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="238.2" cy="202.7" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
   <circle cx="265.4" cy="204.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="292.6" cy="201.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="319.7" cy="204.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="346.9" cy="201.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="374.1" cy="198.1" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="401.2" cy="201.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="428.4" cy="204.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="455.6" cy="195.1" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="482.8" cy="192.2" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="509.9" cy="201.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="537.1" cy="186.2" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="564.3" cy="201.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="591.4" cy="50.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="618.6" cy="204.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="645.8" cy="171.4" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="673.0" cy="189.2" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="700.1" cy="201.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="292.6" cy="202.7" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="319.7" cy="201.4" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="346.9" cy="202.7" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="374.1" cy="204.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="401.2" cy="200.1" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="428.4" cy="198.8" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="455.6" cy="202.7" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="482.8" cy="196.2" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="509.9" cy="202.7" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="537.1" cy="136.7" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="564.3" cy="204.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="591.4" cy="189.8" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="618.6" cy="197.5" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="645.8" cy="202.7" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="673.0" cy="204.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="700.1" cy="204.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
   <circle cx="727.3" cy="204.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="754.5" cy="204.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="781.7" cy="204.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="808.8" cy="130.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <circle cx="836.0" cy="73.7" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
-  <text x="48.0" y="228" text-anchor="middle" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">11-09</text>
-  <text x="183.9" y="228" text-anchor="middle" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">11-14</text>
-  <text x="319.7" y="228" text-anchor="middle" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">11-19</text>
-  <text x="455.6" y="228" text-anchor="middle" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">11-24</text>
-  <text x="591.4" y="228" text-anchor="middle" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">11-29</text>
-  <text x="727.3" y="228" text-anchor="middle" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">12-04</text>
-  <text x="836.0" y="228" text-anchor="middle" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">12-08</text>
+  <circle cx="754.5" cy="171.6" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="781.7" cy="50.0" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="808.8" cy="184.6" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <circle cx="836.0" cy="192.4" r="3.2" fill="#00d4ff" stroke="#0d1117" stroke-width="1"/>
+  <text x="48.0" y="228" text-anchor="middle" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">11-11</text>
+  <text x="183.9" y="228" text-anchor="middle" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">11-16</text>
+  <text x="319.7" y="228" text-anchor="middle" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">11-21</text>
+  <text x="455.6" y="228" text-anchor="middle" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">11-26</text>
+  <text x="591.4" y="228" text-anchor="middle" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">12-01</text>
+  <text x="727.3" y="228" text-anchor="middle" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">12-06</text>
+  <text x="836.0" y="228" text-anchor="middle" fill="#8b949e" font-size="10" font-family="Segoe UI, Ubuntu, sans-serif">12-10</text>
 </svg>
